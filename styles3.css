@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #102025, #1b3650);
+    color: #fff;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 50px;
+}
+
+.card {
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 20px;
+    margin: 20px;
+    width: 300px;
+    padding: 20px;
+    transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.card h3 {
+    margin: 10px 0;
+    font-size: 1.5em;
+    color: #00d1b2;
+}
+
+.card p {
+    font-size: 1em;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #ddd;
+}
+
+.price {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #ffab00;
+}
+
+.buy-now {
+    background-color: #00d1b2;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.buy-now:hover {
+    background-color: #00bfa5;
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeInUp 1s ease;
+}
